@@ -1,0 +1,1 @@
+{"engines":{"node":">=22"},"name":"steady-tide-momentum","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs"},"type":"module"}
